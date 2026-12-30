@@ -1,5 +1,7 @@
 # Coder Buddy · Web playground
 
+**[Open the live app](https://div68143.github.io/Coder_buddy/)**
+
 Open [index.html](index.html) in a modern browser. No installation or server is required.
 
 - Try the counter, switch between HTML, CSS and JavaScript, and run with Ctrl or Cmd + Enter.
